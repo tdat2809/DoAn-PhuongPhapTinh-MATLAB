@@ -1,0 +1,6 @@
+*.m text eol=lf
+*.md text eol=lf
+*.mlapp binary
+*.docx binary
+*.pdf binary
+*.png binary

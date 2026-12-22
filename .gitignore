@@ -1,0 +1,15 @@
+# MATLAB
+*.asv
+*.m~
+*.mlapp~
+*.autosave
+*.slxc
+slprj/
+codegen/
+*.mex*
+*.prj.user
+# Tệp tạm hệ điều hành, Office và bảng xuất ra từ ứng dụng
+~$*
+Thumbs.db
+.DS_Store
+*_ket_qua.csv
