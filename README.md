@@ -1,15 +1,15 @@
 # Đồ án thực hành Phương pháp tính và MATLAB
 
-Ứng dụng MATLAB App Designer R2026a gồm sáu tab. Giao diện và các hàm dùng chung được quản lý riêng với các hàm số học. Mỗi nhóm chức năng có thể được tích hợp và kiểm tra độc lập.
+Ứng dụng MATLAB App Designer gồm sáu tab. Giao diện và các hàm dùng chung được quản lý riêng với các hàm số học. Mỗi nhóm chức năng có thể được tích hợp và kiểm tra độc lập.
 
 ## Phân công
 
 | Thành viên | MSSV | Công việc | Tỷ lệ |
 |---|---|---|---:|
-| Trần Tấn Đạt | 24207008 | Trưởng nhóm, giao diện App Designer, xử lý đầu vào, đồ thị và tích hợp | 33⅓% |
-| Hồ Trí Anh | 24207056 | Nội suy Newton và Lagrange, hồi quy, kiểm thử mô hình | 33⅓% |
-| Phạm Sĩ Bình | 24207069 | Tìm nghiệm, sai phân, tích phân và kiểm thử các phương pháp | 33⅓% |
-| **Tổng** | | | **100%** |
+| Trần Tấn Đạt | 24207008 | Trưởng nhóm, giao diện App Designer, xử lý đầu vào, đồ thị và tích hợp |  |
+| Hồ Trí Anh | 24207056 | Nội suy Newton và Lagrange, hồi quy, kiểm thử mô hình |  |
+| Phạm Sĩ Bình | 24207069 | Tìm nghiệm, sai phân, tích phân và kiểm thử các phương pháp |  |
+
 
 ## Chạy ứng dụng
 
