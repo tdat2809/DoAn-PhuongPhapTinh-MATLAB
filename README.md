@@ -4,10 +4,10 @@
 
 ## Phân công
 
-| Thành viên | MSSV | Công việc | Tỷ lệ |
+| Thành viên | MSSV | Công việc |
 |---|---|---|---:|
 | Trần Tấn Đạt | 24207008 | Trưởng nhóm, giao diện App Designer, xử lý đầu vào, đồ thị và tích hợp |  |
-| Hồ Trí Anh | 24207056 | Nội suy Newton và Lagrange, hồi quy, kiểm thử mô hình |  |
+| Hồ Trí Anh | 24207065 | Nội suy Newton và Lagrange, hồi quy, kiểm thử mô hình |  |
 | Phạm Sĩ Bình | 24207069 | Tìm nghiệm, sai phân, tích phân và kiểm thử các phương pháp |  |
 
 
